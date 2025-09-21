@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --color-shoumen: #d4135a; 
+   --font-shoumen: "Titillium Web", sans-serif; 
+}
